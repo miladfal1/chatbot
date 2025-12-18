@@ -1,0 +1,77 @@
+version: "3.1"
+
+rules:
+  - rule: Greet user
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - rule: Goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - rule: User thanks bot
+    steps:
+      - intent: thanks
+      - action: utter_thanks
+
+  - rule: User asks for help
+    steps:
+      - intent: ask_help
+      - action: utter_help
+
+  - rule: User asks for contact info
+    steps:
+      - intent: ask_contact
+      - action: utter_contact
+
+  - rule: User asks how to use
+    steps:
+      - intent: ask_how_use
+      - action: utter_how_use
+      - action: utter_how_use_followup
+
+  - rule: User asks bot name
+    steps:
+      - intent: ask_bot_name
+      - action: utter_ask_bot_name
+
+  - rule: User asks bot age
+    steps:
+      - intent: ask_bot_age
+      - action: utter_ask_bot_age
+
+  - rule: User asks who made bot
+    steps:
+      - intent: ask_who_made_you
+      - action: utter_ask_who_made_you
+
+  - rule: User compliments bot
+    steps:
+      - intent: bot_compliment
+      - action: utter_bot_compliment
+
+  - rule: User asks for a joke
+    steps:
+      - intent: bot_joke
+      - action: utter_bot_joke
+
+  - rule: User asks about capabilities
+    steps:
+      - intent: ask_capabilities
+      - action: utter_capabilities
+
+  - rule: Handle NLU fallback
+    steps:
+      - intent: nlu_fallback
+      - action: utter_nlu_fallback
+
+  - rule: Handle Out of Scope
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope
+
+  - rule: Default fallback
+    steps:
+      - action: utter_default

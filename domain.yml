@@ -1,0 +1,204 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+
+  - ask_mood
+  - mood_happy
+  - mood_unhappy
+  - mood_neutral
+  - user_angry
+  - user_tired
+
+  - ask_help
+  - ask_contact
+  - ask_how_use
+  - ask_more_info
+
+  - affirm
+  - deny
+
+  - thanks
+
+  - ask_capabilities
+
+  - ask_bot_name
+  - ask_bot_age
+  - ask_who_made_you
+  - bot_compliment
+  - bot_joke
+  - out_of_scope
+  - nlu_fallback
+
+  - order_not_completed
+  - describe_problem
+
+  - ask_dollar_price
+  - ask_gold_price
+
+slots:
+  user_name:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_text
+
+  last_topic:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+
+  problem_description:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_text
+
+responses:
+  utter_welcome:
+    - text: "سلام! 👋 من دستیار مجازی هستم. آماده‌ام تا راهنمایی‌ت کنم. از کجا شروع کنیم؟ (مثلاً: «نحوه استفاده»، «تماس با پشتیبانی» یا «راهنما»)"
+    - text: "درود بر تو! 🌞 من اینجام تا کمکت کنم — بگو از کدوم بخش شروع کنیم؟"
+
+  utter_greet:
+    - text: "سلام! خوش اومدی 😊"
+    - text: "درود! در چه زمینه‌ای کمکت کنم؟"
+
+  utter_goodbye:
+    - text: "خداحافظ! روز خوبی داشته باشی 👋"
+    - text: "فعلاً! هر وقت خواستی من همینجام 🤖"
+    - text: "ممنون از گفت‌وگو 🌟 تا دیدار بعد!"
+
+  utter_ask_mood:
+    - text: "من عالی‌ام، مرسی که پرسیدی! 😄 تو چطوری؟"
+    - text: "خوبم، آماده‌ام تا کمکت کنم ☀️ تو حالت چطوره؟"
+    - text: "عالی‌ام 🙌 امیدوارم تو هم خوب باشی."
+
+  utter_happy:
+    - text: "خیلی خوبه! خوشحال شدم 😊"
+    - text: "عالیه! مثبت بمون 🌟"
+    - text: "خوشحالم که حالت خوبه 💪"
+
+  utter_unhappy:
+    - text: "متأسفم که حالت خوب نیست 😔 می‌خوای در موردش حرف بزنیم؟"
+    - text: "درکت می‌کنم 💬 بعضی روزها سختن، ولی من اینجام که کمک کنم."
+    - text: "امیدوارم زودتر حالت بهتر شه 🌤️"
+
+  utter_neutral:
+    - text: "فهمیدم، حالت معمولیه. می‌خوای یه موضوع جالب شروع کنیم؟"
+    - text: "باشه 😊 هر وقت خواستی درباره چیزی حرف بزن، من اینجام."
+
+  utter_angry:
+    - text: "متأسفم که ناراحتی 😔 اگه بگی چرا، شاید بتونم کمکت کنم."
+    - text: "می‌فهمم 😞 گاهی فقط گفتنش کمک می‌کنه. بگو چی ناراحتت کرده."
+
+  utter_tired:
+    - text: "خسته بودنت طبیعیه 😴 شاید یه استراحت کوتاه کمکت کنه. می‌خوای پیشنهاد بدم؟"
+    - text: "می‌فهمم، کمی استراحت کن تا انرژی بگیری 🌿"
+
+  utter_help:
+    - text: "حتماً 🙌 لطفاً بگو در چه بخشی به مشکل خوردی تا دقیق‌تر راهنمایی‌ت کنم."
+    - text: "بگو کجای کار گیر کردی؟ قدم‌به‌قدم کمکت می‌کنم."
+    - text: "برای پشتیبانی سریع‌تر بگو: «تماس با پشتیبانی» یا مشکلت رو توضیح بده."
+
+  utter_contact:
+    - text: |
+        برای تماس با ما می‌تونی از صفحهٔ «تماس با ما» استفاده کنی:
+        🔗 http://localhost:3000/contact
+        یا ایمیل بفرست به 📧 support@example.com
+      metadata:
+        category: "support"
+    - text: |
+        می‌تونی از فرم تماس داخل سایت پیام بدی
+        یا مستقیم ایمیل بفرستی: support@example.com
+
+  utter_how_use:
+    - text: |
+        برای استفاده از سرویس دو روش داری:
+        ۱️⃣ اجرای مستقیم سرویس در محیط خودت  
+        ۲️⃣ مراجعه به صفحهٔ راهنما یا ویدیوی آموزشی 👇  
+        🔗 http://localhost:3000/tutorial
+    - text: |
+        می‌تونی از صفحهٔ آموزش استفاده کنی:  
+        📘 http://localhost:3000/tutorial  
+        یا مرحله‌به‌مرحله با من پیش بری.
+
+  utter_how_use_followup:
+    - text: "می‌خوای لینک ویدیوی آموزشی رو برات بفرستم؟ 🎥"
+    - text: "می‌خوای با هم قدم‌به‌قدم سرویس رو اجرا کنیم؟"
+
+  utter_provide_video:
+    - text: "این هم لینک ویدیوی آموزشی 🎬 http://localhost:3000/tutorial"
+    - text: "با این ویدیو می‌تونی راحت یاد بگیری 👇 http://localhost:3000/tutorial"
+
+  utter_ask_more:
+    - text: "می‌خوای اطلاعات بیشتری در این مورد بدم؟ 📘"
+    - text: "مایلی مثال یا راهنمای گام‌به‌گام برات بیارم؟"
+    - text: "بگو دنبال چه جزییاتی هستی تا دقیق‌تر توضیح بدم."
+
+  utter_affirm:
+    - text: "خیلی خوب 😊"
+    - text: "باشه، ادامه می‌دم."
+    - text: "عالیه، انجام شد."
+
+  utter_deny:
+    - text: "باشه، انجام نمیدم."
+    - text: "مشکلی نیست 👌 می‌خوای گزینهٔ دیگه‌ای امتحان کنیم؟"
+
+  utter_thanks:
+    - text: "خواهش می‌کنم 🙏 خوشحال شدم که تونستم کمکت کنم!"
+    - text: "قابلی نداشت 😊 هر وقت خواستی در خدمتت هستم."
+    - text: "با کمال میل، امیدوارم دوباره بتونم کمکت کنم 💬"
+
+  utter_ask_bot_name:
+    - text: "من دستیار مجازی این سایت هستم 😊 می‌تونی هر اسمی خواستی روم بذاری!"
+  utter_ask_bot_age:
+    - text: "من تازه متولد شدم 😄 اما همیشه در حال یادگیری‌ام!"
+  utter_ask_who_made_you:
+    - text: "من توسط تیم توسعهٔ این سایت ساخته شدم 👩‍💻👨‍💻"
+  utter_bot_compliment:
+    - text: "مرسی از لطفت! 😊 خوشحالم که مفید بودم."
+  utter_bot_joke:
+    - text: "چرا کامپیوترها گرسنه نمی‌شن؟ چون همیشه یه ‘بایت’ دارن! 😄"
+
+  utter_capabilities:
+    - text: |
+        من می‌تونم کارهای زیر رو انجام بدم:  
+        1️⃣ راهنمایی درباره سرویس‌ها  
+        2️⃣ ارائه لینک‌های آموزشی و ویدیو  
+        3️⃣ پاسخ به پرسش‌های متداول  
+        4️⃣ گفت‌وگوی دوستانه و احوال‌پرسی  
+        5️⃣ پیشنهاد منابع آموزشی مرتبط  
+        6️⃣ کمک قدم‌به‌قدم در اجرای سرویس‌ها  
+        7️⃣ پشتیبانی عمومی و فنی
+
+  utter_out_of_scope:
+    - text: "این موضوع خارج از حیطهٔ کاری منه 🤖 ولی می‌تونم دربارهٔ سرویس‌های سایت کمکت کنم."
+    - text: "در این زمینه اطلاعی ندارم 😅 اما در مورد خدمات سایت می‌تونم کمک کنم."
+
+  utter_nlu_fallback:
+    - text: "متوجه منظورت نشدم 🤔 لطفاً واضح‌تر بگو یا از منو استفاده کن (مثل «راهنما» یا «کمک»)."
+    - text: "ممکنه منظورت رو یه جور دیگه بگی؟ گاهی فقط یه کلمه فرق داره 😄"
+
+  utter_default:
+    - text: "ببخشید، دقیق متوجه نشدم 😅 می‌تونی دوباره بگی؟"
+    - text: "ممکنه منظورت رو ساده‌تر بگی؟ یا از دستور «کمک» استفاده کنی."
+
+  utter_ask_problem_details:
+    - text: "لطفاً مشکلتون رو دقیق‌تر توضیح بدید."
+
+  utter_ticket_created:
+    - text: "تیکت شما با موفقیت ثبت شد. پشتیبانی در اسرع وقت بررسی می‌کنه."
+
+  utter_ask_price_error:
+    - text: "متأسفانه در دریافت قیمت مشکلی پیش اومد، لطفاً دوباره تلاش کن."
+
+actions:
+  - action_create_ticket
+  - action_get_dollar_price
+  - action_get_gold_price
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

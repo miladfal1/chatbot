@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">🎓 آموزش هوشمند</div>
+    <nav>
+      <a href="/">خانه</a>
+      <a href="/tutorial">آموزش</a>
+      <a href="#">پشتیبانی</a>
+    </nav>
+  </header>
+
+  <!-- Content -->
+  <section class="tutorial-page">
+    <h1>آموزش استفاده از دستیار هوشمند</h1>
+    <p>
+      در این ویدیو یاد می‌گیرید چگونه از چت‌بات برای دریافت قیمت دلار، طلا
+      و ثبت تیکت پشتیبانی استفاده کنید.
+    </p>
+
+    <div class="video-wrapper">
+      <!-- ویدیوی فیک -->
+      <iframe
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+        title="ویدیو آموزشی"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="tutorial-info">
+      <h3>سرفصل‌ها</h3>
+      <ul>
+        <li>معرفی امکانات سایت</li>
+        <li>استعلام قیمت دلار و طلا</li>
+        <li>ثبت و پیگیری تیکت</li>
+        <li>ارتباط با پشتیبانی</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Chat Widget (همان قبلی) -->
+  <div id="chat-toggle">💬</div>
+
+  <div class="chat-container" id="chat-container">
+    <div class="chat-header">
+      🤖 دستیار هوشمند
+      <span id="close-chat">✕</span>
+    </div>
+
+    <div class="chat-box" id="chat-box">
+      <div class="bot-message">
+        سلام 👋 اگر درباره این آموزش سوالی داری، بپرس.
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input id="user-input" type="text" placeholder="پیامت رو بنویس..." />
+      <button id="send-btn">ارسال</button>
+    </div>
+  </div>
+
+  <script src="/js/chat.js"></script>
+</body>
+</html>

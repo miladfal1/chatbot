@@ -1,0 +1,135 @@
+version: "3.1"
+
+stories:
+  - story: greet and ask capabilities
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_capabilities
+      - action: utter_capabilities
+
+  - story: goodbye and thanks
+    steps:
+      - intent: thanks
+      - action: utter_thanks
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: simple goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: user asks mood and feels happy
+    steps:
+      - intent: ask_mood
+      - action: utter_ask_mood
+      - intent: mood_happy
+      - action: utter_happy
+
+  - story: user asks mood and feels unhappy
+    steps:
+      - intent: ask_mood
+      - action: utter_ask_mood
+      - intent: mood_unhappy
+      - action: utter_unhappy
+
+  - story: user feels neutral
+    steps:
+      - intent: mood_neutral
+      - action: utter_neutral
+
+  - story: user angry
+    steps:
+      - intent: user_angry
+      - action: utter_angry
+
+  - story: user tired
+    steps:
+      - intent: user_tired
+      - action: utter_tired
+
+  - story: user asks for help then contact
+    steps:
+      - intent: ask_help
+      - action: utter_help
+      - intent: ask_contact
+      - action: utter_contact
+
+  - story: user asks how to use and affirms video
+    steps:
+      - intent: ask_how_use
+      - action: utter_how_use
+      - action: utter_how_use_followup
+      - intent: affirm
+      - action: utter_provide_video
+
+  - story: user asks how to use but denies video
+    steps:
+      - intent: ask_how_use
+      - action: utter_how_use
+      - action: utter_how_use_followup
+      - intent: deny
+      - action: utter_help
+
+  - story: user asks for more info then affirms video
+    steps:
+      - intent: ask_more_info
+      - action: utter_ask_more
+      - intent: affirm
+      - action: utter_provide_video
+
+  - story: user asks bot name
+    steps:
+      - intent: ask_bot_name
+      - action: utter_ask_bot_name
+
+  - story: user asks bot age
+    steps:
+      - intent: ask_bot_age
+      - action: utter_ask_bot_age
+
+  - story: user asks who made the bot
+    steps:
+      - intent: ask_who_made_you
+      - action: utter_ask_who_made_you
+
+  - story: user compliments bot
+    steps:
+      - intent: bot_compliment
+      - action: utter_bot_compliment
+
+  - story: user asks for a joke
+    steps:
+      - intent: bot_joke
+      - action: utter_bot_joke
+
+  - story: fallback confusion
+    steps:
+      - intent: nlu_fallback
+      - action: utter_nlu_fallback
+
+  - story: out of scope question
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope
+
+  - story: register ticket for not completed order
+    steps:
+      - intent: order_not_completed
+      - action: utter_ask_problem_details
+      - intent: describe_problem
+        entities:
+          - problem_description
+      - action: action_create_ticket
+      - action: utter_ticket_created
+
+  - story: ask dollar price
+    steps:
+      - intent: ask_dollar_price
+      - action: action_get_dollar_price
+
+  - story: ask gold price
+    steps:
+      - intent: ask_gold_price
+      - action: action_get_gold_price

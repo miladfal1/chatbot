@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">📞 تماس با ما</div>
+    <nav>
+      <a href="/">خانه</a>
+      <a href="/tutorial">آموزش</a>
+      <a href="/contact">تماس با ما</a>
+    </nav>
+  </header>
+
+  <!-- Contact Page -->
+  <section class="contact-page">
+    <h1>با ما در ارتباط باشید</h1>
+    <p>
+      اگر سوالی دارید یا نیاز به راهنمایی بیشتر هست، از طریق فرم زیر با ما تماس بگیرید.
+      تیم پشتیبانی در اسرع وقت پاسخگو خواهد بود.
+    </p>
+
+    <div class="contact-container">
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h3>اطلاعات تماس</h3>
+        <ul>
+          <li>📧 ایمیل: support@example.com</li>
+          <li>📞 تلفن: 021-12345678</li>
+          <li>📍 آدرس: تهران، خیابان مثال، پلاک ۱۲</li>
+        </ul>
+      </div>
+
+      <!-- Contact Form (Fake) -->
+      <form class="contact-form">
+        <h3>فرم تماس</h3>
+
+        <input type="text" placeholder="نام شما" />
+        <input type="email" placeholder="ایمیل شما" />
+        <textarea rows="4" placeholder="پیام شما"></textarea>
+
+        <button type="button">ارسال پیام</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- Chat Widget -->
+  <div id="chat-toggle">💬</div>
+
+  <div class="chat-container" id="chat-container">
+    <div class="chat-header">
+      🤖 دستیار هوشمند
+      <span id="close-chat">✕</span>
+    </div>
+
+    <div class="chat-box" id="chat-box">
+      <div class="bot-message">
+        سلام 👋  
+        اگر سوالی درباره پشتیبانی یا تماس با ما داری، بپرس.
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input id="user-input" type="text" placeholder="پیامت رو بنویس..." />
+      <button id="send-btn">ارسال</button>
+    </div>
+  </div>
+
+  <script src="/js/chat.js"></script>
+</body>
+</html>

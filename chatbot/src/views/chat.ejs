@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="logo">🛍️ آز هوش مصنوعی پروژه چت بات! </div>
+    <nav>
+      <a href="#">خانه</a>
+      <a href="#">محصولات</a>
+      <a href="#">پشتیبانی</a>
+      <a href="#">تماس با ما</a>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <h1> پشتیبانی سریع</h1>
+    <p>با دستیار هوشمند ما، قیمت دلار، طلا و پشتیبانی سفارشات همیشه در دسترس شماست.</p>
+    <button class="primary-btn">مشاهده محصولات</button>
+  </section>
+
+  <!-- ===== Cards ===== -->
+  <section class="cards">
+    <div class="card">
+      <h3>💵 قیمت ارز</h3>
+      <p>اطلاع لحظه‌ای از قیمت دلار</p>
+    </div>
+    <div class="card">
+      <h3>✨ قیمت طلا</h3>
+      <p>نرخ طلای ۱۸ عیار</p>
+    </div>
+    <div class="card">
+      <h3>🎧 پشتیبانی</h3>
+      <p>ثبت و پیگیری تیکت</p>
+    </div>
+  </section>
+
+  <!-- ===== Chat Widget Button ===== -->
+  <div id="chat-toggle">💬</div>
+
+  <!-- ===== Chat Widget ===== -->
+  <div class="chat-container" id="chat-container">
+    <div class="chat-header">
+      🤖 دستیار هوشمند
+      <span id="close-chat">✕</span>
+    </div>
+
+    <div class="chat-box" id="chat-box">
+      <div class="bot-message">
+        سلام! 👋  
+        من دستیار هوشمند سایت هستم، چطور می‌تونم کمکت کنم؟
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input id="user-input" type="text" placeholder="پیامت رو بنویس..." />
+      <button id="send-btn">ارسال</button>
+    </div>
+  </div>
+
+  <script src="/js/chat.js"></script>
+</body>
+</html>

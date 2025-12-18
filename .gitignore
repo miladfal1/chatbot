@@ -1,0 +1,44 @@
+########################
+# Rasa / Python
+########################
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Rasa trained models
+models/
+.cache/
+.rasa/
+
+########################
+# Node.js
+########################
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+########################
+# Logs
+########################
+logs/
+*.log
+
+########################
+# OS / Editor
+########################
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+########################
+# Temp / Build
+########################
+dist/
+build/
+tmp/
+temp/
